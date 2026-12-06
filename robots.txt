@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://sushmaanirudh27-hub.github.io/website/sitemap.xml
