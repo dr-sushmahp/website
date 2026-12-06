@@ -1,0 +1,273 @@
+cv:
+  name: Dr. Sushma Helagalli Paramashivaiah, MBBS
+  label: PGY-4 Neurology Resident · Academic and Wellness Chief Resident · Incoming Vascular Neurology Fellow
+  email: sushma.hp97@gmail.com
+  phone: "+1 646-384-0221"
+  location: Philadelphia, PA
+  image: ""
+  summary: >
+    PGY-4 Neurology Resident and Academic & Wellness Chief Resident at Jefferson Einstein Hospital,
+    focused on acute stroke care and neurocritical care. Incoming Vascular Neurology Fellow at UC Davis Health (July 2027).
+
+  social_networks:
+    - network: ORCID
+      username: 0000-0002-9265-8955
+
+  sections:
+    Education:
+      - institution: University of California, Davis (UC Davis Health)
+        location: Sacramento, CA
+        area: Vascular Neurology Fellowship
+        studyType: Incoming Fellow
+        start_date: 2027-07
+
+      - institution: Jefferson Einstein Hospital
+        location: Philadelphia, PA
+        area: Neurology
+        studyType: Academic and Wellness Chief Resident
+        start_date: 2026
+        end_date: present
+
+      - institution: Einstein-Jefferson Healthcare Network
+        location: Philadelphia, PA
+        area: Neurology Residency (PGY-4)
+        studyType: Resident Physician
+        start_date: 2023-07
+        end_date: present
+
+      - institution: Einstein-Jefferson Healthcare Network
+        location: Philadelphia, PA
+        area: Preliminary Internal Medicine Residency
+        studyType: 1-Year Preliminary Resident
+        start_date: 2023-07
+        end_date: 2024-07
+
+      - institution: Yenepoya Medical College
+        location: Mangalore, Karnataka, India
+        area: Rotating Internship / House Surgency
+        studyType: Medical Internship
+        start_date: 2019
+        end_date: 2020
+
+      - institution: Yenepoya Medical College
+        location: Mangalore, Karnataka, India
+        area: Medicine and Surgery
+        studyType: MBBS
+        start_date: 2014
+        end_date: 2019
+
+    Experience:
+      - company: Jefferson Einstein Hospital
+        position: Academic and Wellness Chief Resident, Neurology
+        location: Philadelphia, PA
+        start_date: 2026
+        end_date: present
+        highlights:
+          - "Neurology Grand Rounds: Organize the department's Grand Rounds series and invite speakers across all neurology subspecialties."
+          - "Speaker Coordination: Coordinate with internal and visiting faculty on dates, logistics, and speaker introductions."
+          - "Program Evaluation Committee: Serve as resident member reviewing the residency program and advocating for resident wellness."
+          - "Resident Wellness: Plan and organize wellness events for residents throughout the academic year."
+          - "Social Media: Manage the residency program's social media page highlighting news, educational events, and resident achievements."
+
+      - company: Einstein-Jefferson Healthcare Network
+        position: Neurology Resident (PGY-4)
+        location: Philadelphia, PA
+        start_date: 2023-07
+        end_date: present
+        highlights:
+          - "Vascular Neurology: Lead stroke codes, make thrombolysis and thrombectomy decisions, and manage ischemic and hemorrhagic stroke patients in the ICU and inpatient service directly alongside attendings."
+          - "Neurocritical Care: Manage critically ill stroke patients including ICP management, mechanical ventilation, and multimodal monitoring."
+          - "Stroke Quality & Multidisciplinary Collaboration: Collaborate with stroke coordinators, neurointerventionalists, neurosurgeons, and rehabilitation teams; participate in Stroke Council Meetings and stroke prevention initiatives."
+          - "Teaching & Mentorship: Mentor USMLE neurology residency applicants and actively teach medical students."
+
+      - company: Fortis Hospital, B.G. Road
+        position: Resident Medical Officer
+        location: Bangalore, India
+        start_date: 2022-11
+        end_date: 2023-04
+        highlights:
+          - "Managed patient care across neurology, neurosurgery, oncology, orthopedics, and cardiology."
+          - "Conducted clinical assessments, participated in emergency care, and presented cases including stroke, cerebellitis, Guillain-Barré syndrome, and SIADH."
+
+      - company: St. Anthony Hospital
+        position: US Clinical Experience in Neurology
+        location: Chicago, IL
+        start_date: 2022-08
+        end_date: 2022-09
+        highlights:
+          - "Conducted neurological exams, participated in inpatient rounds, emergency consultations, and outpatient visits."
+          - "Assisted in NCS/EMG studies and administered migraine injections."
+
+      - company: The Neurology Clinic of Washington
+        position: US Clinical Experience in Neurology (with Dr. Nirjaleshwar Nikhar)
+        location: Maryland
+        start_date: 2022-07
+        end_date: 2022-08
+        highlights:
+          - "Assisted in diagnostic procedures (EMG, NCS, Botox injections), conducted patient interviews, updated EMR progress notes, and interpreted neuroimaging studies."
+
+      - company: George Washington University
+        position: US Clinical Experience in Neurology
+        location: Washington, D.C.
+        start_date: 2022-06
+        end_date: 2022-07
+        highlights:
+          - "Conducted patient interviews, contributed to neurological and psychiatric case discussions, and gained experience in sleep disorders and sleep apnea screening."
+
+      - company: Medi-Nerv Neurology Clinic
+        position: Junior Doctor
+        location: Mangalore, India
+        start_date: 2021-12
+        end_date: 2022-05
+        highlights:
+          - "Assisted with patient history-taking and examinations for peripheral neuropathy, Parkinson's disease, and myopathy."
+
+      - company: Yenepoya University, Department of Neurology
+        position: Junior Resident
+        location: Mangalore, India
+        start_date: 2021-04
+        end_date: 2021-11
+        highlights:
+          - "Observed and participated in management of emergency neurological conditions including CVT, CVA, and GBS; presented cases and interpreted neuroimaging during rounds."
+
+      - company: SUNY Downstate, Kings County Hospital & Swedish Covenant Hospital
+        position: Elective Clinical Rotations in Internal Medicine
+        location: Brooklyn, NY & Chicago, IL
+        start_date: 2019
+        end_date: 2019
+
+    Projects:
+      - name: Timing of Anticoagulation Reversal in Intracerebral Hemorrhage (ICH)
+        summary: "Retrospective study at Einstein-Jefferson Healthcare Network evaluating door-to-reversal time in ICH and its impact on clinical outcomes (with Dr. Maria Diaz Rojas and Dr. Ryna Then)."
+        start_date: 2023-07
+        end_date: present
+
+      - name: Ex Vivo Assay of SARS-CoV-2 Specific T-Cell Responses
+        summary: "Research Assistant under Dr. Vaswani (Centre for Ethics, Yenepoya University); contributed to study protocol, COVID literature review, participant information sheets, and informed consent."
+        start_date: 2021
+        end_date: 2021
+
+      - name: Therapeutic Role of Phyllanthus amarus on Pilocarpine-Induced Status Epilepticus
+        summary: "Principal Investigator on an ICMR-approved preclinical trial in experimental animals, from protocol formulation to manuscript publication."
+        start_date: 2016
+        end_date: 2016
+
+    Publications:
+      - title: "Hypercoagulable Workup in Cryptogenic Stroke: What to Test, and When"
+        authors:
+          - Zafar S, Paramashivaiah SH, Prabhu A, Uppal M, Levis-Lahti G, Yaddanapudi S
+        publisher: "The Neurohospitalist 2026;16(4):358-361"
+        releaseDate: 2026
+        url: https://doi.org/10.1177/19418744261434353
+
+      - title: "Pregnancy: CNS complications"
+        authors:
+          - Paramashivaiah SH, Prabhu AM
+        publisher: "MedLink Neurology (Editor-in-Chief: Lewis SL)"
+        releaseDate: 2026-07-22
+        url: https://www.medlink.com/articles/pregnancy-cns-complications
+
+      - title: "Chapter 10 - Human microbiome and neuro-developmental disorders"
+        authors:
+          - Capirig CJS, Moncayo J, Paramashivaiah SH, Khor SB, Ong BA, Garcia CA
+        publisher: "Human Microbiome Drug Targets, Elsevier, pp. 133-150"
+        releaseDate: 2025
+        url: https://doi.org/10.1016/B978-0-443-15435-5.00010-4
+
+      - title: "A Rare Presentation of CVT"
+        authors:
+          - Salma Suhana, Sushma H P
+        publisher: "International Journal of Pharmaceutical and BioMedical Science 2022;2(10):407-409"
+        releaseDate: 2022-10-06
+        url: https://ijpbms.com/index.php/ijpbms/article/view/149
+
+      - title: "Therapeutic role of Phyllanthus amarus on pilocarpine induced status epilepticus in experimental animals"
+        authors:
+          - Paramashivaiah SH
+        publisher: "PUMRJ 2019;2(1):14-17"
+        releaseDate: 2019-05-04
+
+    Volunteer:
+      - company: Community Stroke Prevention Education (West Oak Lane Library)
+        position: Volunteer Educator
+        location: Philadelphia, PA
+        start_date: 2025-03
+        end_date: 2025-03
+        summary: Screened adults for hypertension and educated families on stroke symptom recognition, prevention, and rehabilitation.
+
+      - company: Hospital Stroke Awareness Program (Jefferson Einstein Hospital)
+        position: Volunteer Educator
+        location: Philadelphia, PA
+        start_date: 2024-05
+        end_date: present
+        summary: Annual May Stroke Awareness Month program checking blood pressure and teaching hospital visitors about stroke.
+
+      - company: Kara Seva, Medical Students NGO (Yenepoya Medical College)
+        position: Active Team Member
+        location: Mangalore, India
+        start_date: 2015
+        end_date: present
+        summary: Screening and treatment of common childhood illnesses among underprivileged school students, health education, and career development.
+
+      - company: Ashraya, Student Charitable Trust (Yenepoya University)
+        position: Active Team Member
+        location: Mangalore, India
+        start_date: 2015
+        end_date: 2016
+        summary: Raised funds for treatment of underprivileged patients at Yenepoya Hospital through art exhibitions and food festivals.
+
+    Awards:
+      - title: 3rd Prize in Paper Presentation
+        date: 2017
+        awarder: Undergraduate Medical Research Conference
+
+      - title: ICMR Undergraduate Research Project Grant
+        date: 2016
+        awarder: Indian Council of Medical Research (ICMR)
+
+      - title: 1st Prize, Anatomy Dissection Competition
+        date: 2015
+        awarder: Yenepoya University
+
+    Certificates:
+      - name: Pennsylvania Medical License
+        date: 2023
+        issuer: Commonwealth of Pennsylvania (2023 - Present)
+        icon: fa-solid fa-id-card
+
+      - name: Karnataka Medical Council Registration
+        date: 2020
+        issuer: Karnataka Medical Council, India (2020 - Present)
+        icon: fa-solid fa-id-card
+
+      - name: BLS & ACLS Certification
+        date: 2023
+        issuer: American Heart Association
+        icon: fa-solid fa-heart-pulse
+
+      - name: ECFMG Certification
+        date: 2022
+        issuer: Educational Commission for Foreign Medical Graduates
+        icon: fa-solid fa-certificate
+
+    Interests:
+      - name: American Academy of Neurology (AAN)
+        icon: fa-solid fa-brain
+        keywords: "Member (2024 - Present)"
+
+      - name: American Neurological Association (ANA)
+        icon: fa-solid fa-user-doctor
+        keywords: "Member (2023 - Present)"
+
+      - name: Karnataka Medical Council
+        icon: fa-solid fa-stethoscope
+        keywords: "Member (2020 - Present)"
+
+    References:
+      - name: Dr. Aparna Prabhu, MD, MRCP
+        icon: fa-solid fa-user-doctor
+        reference: "Neurology Residency Program Director, Einstein-Jefferson Healthcare Network · aparna.prabhu@jefferson.edu"
+
+      - name: Dr. Maria Diaz Rojas, MD
+        icon: fa-solid fa-user-doctor
+        reference: "Stroke Director, Einstein-Jefferson Healthcare Network · maria.diaz-rojas@jefferson.edu"

@@ -1,0 +1,33 @@
+"Neurohospitalist":
+  url: https://journals.sagepub.com/home/nho
+  color: "#1e4e5f"
+
+"MedLink":
+  url: https://www.medlink.com/
+  color: "#3d5a6c"
+
+"Elsevier":
+  url: https://www.elsevier.com/
+  color: "#7c4a50"
+
+"AAN 2026":
+  url: https://www.aan.com/
+  color: "#2b5f6e"
+
+"AAN 2025":
+  url: https://www.aan.com/
+  color: "#2b5f6e"
+
+"ANA 2023":
+  url: https://myana.org/
+  color: "#4a5d73"
+
+"IJPBMS":
+  url: https://ijpbms.com/
+  color: "#6b655e"
+
+"PUMRJ":
+  color: "#6b655e"
+
+"AFMC 2018":
+  color: "#78716c"
