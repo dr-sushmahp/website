@@ -210,7 +210,7 @@ nav_order: 5
 <script>
 (function () {
   const recipient = "sushma.hp97@gmail.com";
-  const endpoint = "https://formsubmit.co/ajax/" + recipient;
+  const endpoint = "https://formsubmit.co/ajax/0efc50f2c52eca189c7d6b59415d411f";
   const selectedTopics = new Set();
   let selectedFormat = "Email";
   let selectedTime = "";
@@ -294,13 +294,18 @@ nav_order: 5
     sendBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
     statusEl.textContent = "";
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 10000);
+
     try {
       const response = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
+        signal: controller.signal,
         body: JSON.stringify({
           _subject: subject,
           _template: "table",
+          _captcha: "false",
           name: name,
           email: senderEmail,
           organization: org || "Not specified",
@@ -311,18 +316,24 @@ nav_order: 5
           message: note,
         }),
       });
+      clearTimeout(timeoutId);
 
-      if (response.ok) {
+      const data = await response.json().catch(() => ({}));
+      if (response.ok && (data.success === "true" || data.success === true)) {
         statusEl.textContent = "Thank you! Your note has been sent directly to Dr. Paramashivaiah.";
         form.reset();
         selectedTopics.clear();
         syncTopics();
+      } else if (data.message) {
+        statusEl.classList.add("is-error");
+        statusEl.textContent = data.message;
       } else {
         throw new Error("Delivery failed");
       }
     } catch (err) {
+      clearTimeout(timeoutId);
       statusEl.classList.add("is-error");
-      statusEl.innerHTML = 'Could not send automatically. <a href="mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '">Click here to email directly</a>.';
+      statusEl.innerHTML = 'Could not send automatically (timed out or blocked). <a href="mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(note) + '">Click here to email directly</a>.';
     } finally {
       sendBtn.disabled = false;
       sendBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Note';

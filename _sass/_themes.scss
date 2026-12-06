@@ -1114,6 +1114,18 @@ html[data-theme="dark"] .c-quote-card {
   padding-right: 2rem;
 }
 
+.c-postcard-right {
+  padding-top: 3.1rem;
+}
+
+.c-field:-webkit-autofill,
+.c-field:-webkit-autofill:hover,
+.c-field:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--global-text-color);
+  -webkit-box-shadow: 0 0 0 1000px var(--global-card-bg-color) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
 .c-label {
   display: block;
   font-size: 0.71rem;
